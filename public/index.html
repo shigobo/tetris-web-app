@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>テトリス - 準備中</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+
+        .container {
+            text-align: center;
+            padding: 2rem;
+            max-width: 600px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .status {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .status h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .features {
+            text-align: left;
+            display: inline-block;
+            margin-top: 1rem;
+        }
+
+        .features li {
+            margin: 0.5rem 0;
+            font-size: 1.1rem;
+        }
+
+        .github-link {
+            display: inline-block;
+            margin-top: 2rem;
+            padding: 1rem 2rem;
+            background: rgba(255,255,255,0.2);
+            border-radius: 8px;
+            text-decoration: none;
+            color: white;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+        }
+
+        .github-link:hover {
+            background: rgba(255,255,255,0.3);
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+            .subtitle {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 テトリス</h1>
+        <p class="subtitle">クラシックなテトリスゲーム</p>
+
+        <div class="status">
+            <h2>🚧 現在開発中</h2>
+            <p>このプロジェクトは現在開発準備中です。</p>
+
+            <ul class="features">
+                <li>✅ プロジェクト仕様策定完了</li>
+                <li>✅ 技術スタック決定（React + TypeScript + Canvas）</li>
+                <li>⏳ 実装開始予定</li>
+            </ul>
+        </div>
+
+        <div>
+            <p><strong>予定される機能：</strong></p>
+            <ul class="features">
+                <li>🎯 SRS回転システム</li>
+                <li>🎨 7-bag方式のテトリミノ生成</li>
+                <li>📱 デスクトップ＆モバイル対応</li>
+                <li>💾 ハイスコア保存</li>
+                <li>⚡ 60fps高速描画</li>
+            </ul>
+        </div>
+
+        <a href="https://github.com/shigobo/tetris-web-app" class="github-link" target="_blank">
+            📖 GitHubで詳細を見る
+        </a>
+    </div>
+</body>
+</html>
